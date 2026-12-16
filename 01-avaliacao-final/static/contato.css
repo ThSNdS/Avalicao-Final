@@ -1,21 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Inter:wght@400;500;600&display=swap');
+
 * {
     margin: 0;
     padding: 0;
-    box-sizing: 0;
+    box-sizing: border-box;
 }
 
+body {
+    background-color: #0d152a;
+    height: 100vh;
+    width: 100vw;
+    overflow: hidden;
+    font-family: 'Inter', sans-serif;
+    color: #f8fafc;
+}
+
+/* Logo branca ampliada no canto superior esquerdo */
 .img-logo {
     display: block;
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 150px;
-    height: 150px;
+    position: fixed;
+    top: 4px;
+    left: 28px;
+    height: 90px;
+    width: auto;
+    z-index: 1001;
+    filter: brightness(0) invert(1) drop-shadow(0 0 8px rgba(41, 182, 246, 0.45));
+    transition: transform 0.3s ease, filter 0.3s ease;
 }
 
+.img-logo:hover {
+    transform: scale(1.05);
+    filter: brightness(0) invert(1) drop-shadow(0 0 14px rgba(41, 182, 246, 0.85));
+}
+
+/* Barra de Navegação */
 nav {
-    text-align: center;
     position: fixed;
-    width: 100%;
     top: 0;
+    left: 0;
+    width: 100%;
+    height: 98px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 32px;
+    background: rgba(13, 21, 42, 0.88);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(56, 189, 248, 0.25);
+    z-index: 1000;
+}
+
+nav a {
+    font-family: 'Montserrat', sans-serif;
+    color: #e2e8f0;
+    text-decoration: none;
+    font-size: 0.92rem;
+    font-weight: 600;
+    letter-spacing: 0.8px;
+    padding: 8px 16px;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    color: #ffffff;
+    background: rgba(41, 182, 246, 0.18);
+    box-shadow: 0 0 15px rgba(41, 182, 246, 0.3);
+}
+
+/* Imagem preenchendo todo o espaço abaixo da barra de navegação */
+img:not(.img-logo) {
+    position: fixed;
+    top: 98px; /* Começa exatamente onde termina a barra nav */
+    left: 0;
+    width: 100vw;
+    height: calc(100vh - 98px); /* Ocupa 100% da altura restante */
+    object-fit: cover; /* Preenche toda a área sem distorcer a imagem */
+    z-index: 1;
+    border: none;
+    border-radius: 0;
 }

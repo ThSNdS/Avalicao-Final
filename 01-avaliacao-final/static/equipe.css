@@ -50,18 +50,18 @@ body::after {
 .img-logo {
     display: block;
     position: fixed;
-    top: 4px;
+    top: 12px; /* Centraliza perfeitamente dentro do nav de 80px */
     left: 28px;
-    height: 90px; /* Tamanho ampliado */
+    height: 56px; /* Mantém proporção ideal na barra */
     width: auto;
     z-index: 1001;
-    filter: brightness(0) invert(1) drop-shadow(0 0 8px rgba(41, 182, 246, 0.45));
+    filter: brightness(1.15) drop-shadow(0 0 8px rgba(41, 182, 246, 0.45));
     transition: transform 0.3s ease, filter 0.3s ease;
 }
 
 .img-logo:hover {
-    transform: scale(1.05);
-    filter: brightness(0) invert(1) drop-shadow(0 0 14px rgba(41, 182, 246, 0.85));
+    transform: scale(1.06);
+    filter: brightness(1.25) drop-shadow(0 0 12px rgba(41, 182, 246, 0.75));
 }
 
 nav {
@@ -69,7 +69,7 @@ nav {
     top: 0;
     left: 0;
     width: 100%;
-    height: 98px; /* Acompanha o novo tamanho da logo */
+    height: 80px;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -80,6 +80,7 @@ nav {
     border-bottom: 1px solid rgba(56, 189, 248, 0.2);
     z-index: 1000;
 }
+
 nav a {
     font-family: 'Montserrat', sans-serif;
     color: #e2e8f0;
