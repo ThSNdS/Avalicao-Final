@@ -129,4 +129,5 @@ nav a:hover::after {
 .img-equipe:hover {
     transform: translate(-50%, -50%) scale(1.015);
     border-color: #00f3ff;
-    filter: contrast(1.1) saturate(1.15) drop-shadow(0 0 20px rgba(0, 243, 255, 0.5)
+    filter: contrast(1.1) saturate(1.15) drop-shadow 0 0 20px rgba(0, 243, 255, 0.5)
+}
