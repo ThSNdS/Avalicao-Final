@@ -7,17 +7,26 @@ app = Flask(__name__)
 def atualizar_data():
     return {'anoAtual': datetime.now().year}
 
-@app.context_processor
-def atualizar_data():
-    return {'anoAtual': datetime.now().year}
+@app.route('/')
+def index():
+    return render_template('index.html')
 
-@app.context_processor
-def atualizar_data():
-    return {'anoAtual': datetime.now().year}
+@app.route('/sobre')
+def sobre():
+    return render_template('sobre.html')
 
-@app.context_processor
-def atualizar_data():
-    return {'anoAtual': datetime.now().year}
+@app.route('/servicos')
+def servicos():
+    return render_template('servicos.html')
+@app.route('/portifolio')
+def portifolio():
+    return render_template('portifolio.html')
+@app.route('/equipe')
+def equipe():
+    return render_template('equipe.html')
+@app.route('/contato')
+def servicos():
+    return render_template('contato.html')
 
 if __name__ == '__main__':
     app.run(debug=True)
