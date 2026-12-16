@@ -19,8 +19,8 @@ def sobre():
 def servicos():
     return render_template('servicos.html')
 @app.route('/portfolio')
-def portifolio():
-    return render_template('portifolio.html')
+def portfolio():
+    return render_template('portfolio.html')
 @app.route('/equipe')
 def equipe():
     return render_template('equipe.html')
