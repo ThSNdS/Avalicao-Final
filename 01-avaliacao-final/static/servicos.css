@@ -1,7 +1,7 @@
 * {
     margin: 0;
     padding: 0;
-    box-sizing: 0;
+    box-sizing: border-box;
 }
 
 .img-logo {
@@ -10,7 +10,6 @@
     top: 0;
     left: 0;
     width: 150px;
-    height: 150px;
 }
 
 nav {
