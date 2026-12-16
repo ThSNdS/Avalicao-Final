@@ -18,14 +18,14 @@ def sobre():
 @app.route('/servicos')
 def servicos():
     return render_template('servicos.html')
-@app.route('/portifolio')
+@app.route('/portfolio')
 def portifolio():
     return render_template('portifolio.html')
 @app.route('/equipe')
 def equipe():
     return render_template('equipe.html')
 @app.route('/contato')
-def servicos():
+def contato():
     return render_template('contato.html')
 
 if __name__ == '__main__':
